@@ -1,0 +1,27 @@
+{% extends 'blog/base.html' %}
+{% load crispy_forms_tags %}
+
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-6">
+    <div class="card shadow">
+      <div class="card-body text-center py-5">
+        <h2 class="card-title mb-4 text-success">
+          <i class="bi bi-check-circle"></i> Logged Out
+        </h2>
+        <p class="lead text-muted">
+          You have been successfully logged out.
+        </p>
+        <a href="{% url 'login' %}" class="btn btn-primary btn-lg">
+          Log In Again
+        </a>
+        <div class="mt-4">
+          <a href="{% url 'home' %}" class="btn btn-outline-secondary">
+            Back to Home
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
